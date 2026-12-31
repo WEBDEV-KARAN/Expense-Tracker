@@ -1,2 +1,2 @@
 # Expense-Tracker
-Your bank account called—it wants to know why you're buying iced coffee again. ☕💀 Stop guessing where your paycheck went! Log every swipe, split bills effortlessly, and roast your own spending habits in real time. 🧾🔥 Save more, stress less, and keep your wallet from filing a restraining order against you. Start tracking today! 💰🚀
+This is a Web Application, an Expense Tracker. It uses local storage to store the data, fully offline, you can add expense data manually or upload a .json file also you can download .json file of the expense data and store on local machine.
